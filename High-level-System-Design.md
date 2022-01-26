@@ -5,8 +5,8 @@
 * [Abstract](#Abstract)
 * [Goal-Objectives](#Goal-Objectives)
     * [StakeHolders](#StakeHolders)
-* Assumptions
-* Limitations & Unknowns
+* [Assumptions](#Assumptions)
+* [Limitations & Unknowns](#Limitations--Unknowns)
 * Out of Scope
 * Proposal
     * Architecture
@@ -57,3 +57,8 @@ Additionally, this project targets the open-source software development communit
 * For Rate limits at the "publisher" only Twitter's limits will be considered seeTwitters Limits. As of 25/01/2021, the Tweet limit is 300 per 3 hour.
 * As per previously mentioned WAQI's terms, all messages/notifications that fail, will be discarded.
 * Next steps(Phase 2) section attempts to reflect feedback, is not to be considered final, it may be updated continuously.
+
+### Limitations & Unknowns
+* Twitter needs to approve a development account.
+
+
