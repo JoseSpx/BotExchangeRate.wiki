@@ -1,8 +1,8 @@
-What's this all about
+#What's this all about
 BotExchangeRate project is a System intented to provide notifications based on exchange rate between dollars(USD) and soles(PE).
 
-Status
+##Status
 This project is currently in development
 
-License
+##License
 MIT License - see LICENSE.md
