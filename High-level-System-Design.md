@@ -8,12 +8,12 @@
 * [Assumptions](#Assumptions)
 * [Limitations & Unknowns](#Limitations--Unknowns)
 * Out of Scope
-* Proposal
-    * Architecture
+* [Proposal](#Proposal)
+    * [Architecture](#Architecture)
         * Phase 1: description
         * Phase 2: nex steps
         * Architecture Diagram description
-        * Architecture Diagram
+        * [Architecture Diagram](#Architecture-Diagram)
         * External components
         * Owned components
         * End-to-End flow:Sequence Diagram
@@ -61,4 +61,7 @@ Additionally, this project targets the open-source software development communit
 ### Limitations & Unknowns
 * Twitter needs to approve a development account.
 
+### Proposal
+#### Architecture
+##### Architecture Diagram
 ![](https://user-images.githubusercontent.com/20952761/151105593-cb269022-48a2-4d96-a45f-e1d846ba0007.jpg)
