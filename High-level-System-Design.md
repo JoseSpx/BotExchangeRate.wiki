@@ -4,7 +4,7 @@
 * [Change Log](#Change-Log)
 * [Abstract](#Abstract)
 * [Goal-Objectives](#Goal-Objectives)
-* StakeHolders
+* [StakeHolders](#StakeHolders)
 * Assumptions
 * Limitations & Unknowns
 * Out of Scope
@@ -44,3 +44,7 @@ Provide a suitable system architecture which would freely provide near-realtime 
 
 Additionally, this project targets the open-source software development community, to share the code of this project, as long as guidance/practices/methodologies used in its development.
 
+#### Stakeholders
+* Project owner: Jose Suarez
+* Users: anyone interested in using or actively using this system with the intention of receiving air quality notifications in a supported area(Mexico).
+* Open-source community: anyone insterested in using this software for learning purposes or those allowed by MIT License.
