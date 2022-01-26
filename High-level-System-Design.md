@@ -1,9 +1,9 @@
 ### Content Index
 
 * [Definitions and Acronyms](#Definitions-and-Acronyms)
-* Change Log
-* Abstract
-* Goal/Objectives
+* [Change Log](#Change-Log)
+* [Abstract](#Abstract)
+* [Goal-Objectives](#Goal-Objectives)
 * StakeHolders
 * Assumptions
 * Limitations & Unknowns
@@ -34,3 +34,13 @@ Note: many of these terms require knowledge on AWS Services and Products, for mo
 * Dynamo DB Streams: it's a notification mechanism that allows to send a DynamoDB item to any listening service in AWS, triggered when Dynamo DB detects changes on such item.
 * US EPA: United States Environmental Protection Agency
 * MIT License: Permissive License by Massachusetts Institute of Technology used in open-source software.
+
+### Change Log
+### Abstract
+This project aims to use public data of Bloomberg web page, and use this data to send notifications to a given user in a near-realtime fashion. The system will be Cloud based and notifications may be published to the public while providing corresponding attribution(s) to the data source(s).
+
+### Goal-Objectives
+Provide a suitable system architecture which would freely provide near-realtime notifications regarding exchange rate from PEN to Dollars. This will allow users to get notified each time window of 1 hour what is the actual exchange rate. This high level design does not inted to dive into the specifics of implementation of the presented components.
+
+Additionally, this project targets the open-source software development community, to share the code of this project, as long as guidance/practices/methodologies used in its development.
+
