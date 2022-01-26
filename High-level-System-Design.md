@@ -4,20 +4,20 @@
 * [Change Log](#Change-Log)
 * [Abstract](#Abstract)
 * [Goal-Objectives](#Goal-Objectives)
-* [StakeHolders](#StakeHolders)
+    * [StakeHolders](#StakeHolders)
 * Assumptions
 * Limitations & Unknowns
 * Out of Scope
 * Proposal
-* Architecture
-* Phase 1: description
-* Phase 2: nex steps
-* Architecture Diagram description
-* Architecture Diagram
-* External components
-* Owned components
-* End-to-End flow:Sequence Diagram
-* Data Structures
+    * Architecture
+        * Phase 1: description
+        * Phase 2: nex steps
+        * Architecture Diagram description
+        * Architecture Diagram
+        * External components
+        * Owned components
+        * End-to-End flow:Sequence Diagram
+    * Data Structures
 * Costs
 
 ### Definitions and Acronyms
